@@ -23,7 +23,7 @@ Designed and implemented a hands-on SOC Analyst home lab using VirtualBox, Kali 
 ## Virtualized Cybersecurity Lab Infrastructure Architecture
              HOST COMPUTER
                    │
-               VirtualBox
+               VMWARE 
                    │
            Host-Only Network
                    │
@@ -42,7 +42,7 @@ Designed and implemented a hands-on SOC Analyst home lab using VirtualBox, Kali 
  
 ## Project Implementation
 
-1. **Virtualization Environment Setup:** Installed and configured Oracle VirtualBox to establish the virtualization environment.
+1. **Virtualization Environment Setup:** Installed and configured VMWARE to establish the virtualization environment.
 
 2. **Operating System Deployment:** Downloaded ISO images and installed Kali Linux, Ubuntu Server 22.04 LTS, and Windows 11.
 
@@ -66,7 +66,7 @@ Screenshots will be added as the project progresses.
 
 #### VirtualBox Configuration
 
-See Screenshots/01-VirtualBox/
+See Screenshots/01-VMWARE /
 
 #### Kali Linux
 
