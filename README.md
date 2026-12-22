@@ -17,7 +17,7 @@ Designed and implemented a hands-on SOC Analyst home lab using VirtualBox, Kali 
 | Kali Linux | Kali Linux | Attacker / Security Testing | Network reconnaissance and authorized security testing |
 | Ubuntu Server | Ubuntu Server 22.04 | Linux Server | Server administration and log analysis |
 | Windows 11 | Windows 11 | Victim / Endpoint | Endpoint monitoring and event collection |
-| VirtualBox | Windows 11 Host | Hypervisor | Virtual machine management |
+| VMWARE     | Windows 11 Host | Hypervisor | Virtual machine management |
 | Network | Host-Only | Isolated Network | Communication between lab machines |
 
 ## Virtualized Cybersecurity Lab Infrastructure Architecture
